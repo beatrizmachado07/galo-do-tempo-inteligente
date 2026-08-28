@@ -40,10 +40,3 @@ A proposta também permite visualizar de maneira simples como informações cole
 ![Galo Rosa](./img/galorosa.jpeg)
 
 ![Galo Roxo](./img/galoroxo.jpeg)
-
-
-## 🔗 Acesso ao Projeto
-
-Você pode acessar o repositório do projeto através do link abaixo:
-
-[Galo do Tempo Inteligente no GitHub](https://github.com/beatrizmachado07/galo-do-tempo-inteligente)
