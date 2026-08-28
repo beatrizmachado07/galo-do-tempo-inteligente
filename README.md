@@ -18,7 +18,6 @@ A mudança visual do Galo é determinada de acordo com a **umidade relativa do a
 
 Dessa forma, o projeto combina a coleta de dados por meio de um dispositivo IoT com o armazenamento e disponibilização dessas informações em nuvem, utilizando a API para apresentar os resultados de maneira visual e interativa na aplicação.
 
----
 
 ## 🎯 Objetivo
 
@@ -33,7 +32,6 @@ O objetivo do projeto é demonstrar, de forma prática, a integração entre:
 
 A proposta também permite visualizar de maneira simples como informações coletadas por um dispositivo podem ser enviadas para a nuvem e posteriormente utilizadas por uma aplicação.
 
----
 
 ## 📸 Capturas do Sistema
 
@@ -43,7 +41,6 @@ A proposta também permite visualizar de maneira simples como informações cole
 
 ![Galo Roxo](./img/galoroxo.jpeg)
 
----
 
 ## 🔗 Acesso ao Projeto
 
